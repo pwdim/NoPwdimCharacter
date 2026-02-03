@@ -1,0 +1,29 @@
+name: NoPwdimCharacter
+version: '${project.version}'
+main: com.pwdim.nopwdimcharacter.NoPwdimCharacter
+author: pwdim
+website: https://pwdim.com
+
+commands:
+  npccreate:
+    description: Cria um novo NPC na sua localização.
+    usage: /npccreate <nome> <mensagem...>
+    permission: npc.create
+    aliases: [newnpc, ncreate]
+
+  npcdelete:
+    description: Deleta um NPC pelo nome.
+    usage: /npcdelete <nome>
+    permission: npc.delete
+    aliases: [delnpc, ndelete]
+
+  npclist:
+    description: Lista todos os NPCs salvos no banco de dados.
+    usage: /npclist
+    permission: npc.list
+    aliases: [nlist, listnpcs]
+
+
+libraries:
+  - com.zaxxer:HikariCP:4.0.3
+  - org.mariadb.jdbc:mariadb-java-client:3.1.2
